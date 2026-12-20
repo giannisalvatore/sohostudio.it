@@ -7,5 +7,5 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
     site: 'https://www.sohostudio.it',
     trailingSlash: 'never',
-    integrations: [react(), tailwind(), sitemap(), icon()],
+    integrations: [react(), tailwind(), sitemap({ customPages: ['https://www.sohostudio.it/'], filter: (page) => !page.includes('/new') }), icon()],
 });
